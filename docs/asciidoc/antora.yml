@@ -1,0 +1,44 @@
+name: networking
+title: Networking
+version: '2026'
+start_page: ROOT:index.adoc
+nav:
+  - modules/ROOT/nav.adoc
+
+asciidoc:
+  attributes:
+    doc-id: ARCHITECTUS-NETWORKING
+    revdate: '2026-02-17'
+    author: Architectus
+    icons: font
+    source-highlighter: highlight.js
+    experimental: ''
+    page-pagination: true
+
+    # Vendors
+    vendor-cisco: Cisco
+    vendor-aruba: Aruba
+    vendor-juniper: Juniper
+    vendor-pfsense: pfSense
+    vendor-paloalto: Palo Alto
+
+    # Protocols
+    proto-ospf: OSPF
+    proto-bgp: BGP
+    proto-eigrp: EIGRP
+    proto-stp: Spanning Tree
+    proto-lacp: LACP
+
+    # 802.1X
+    proto-dot1x: 802.1X
+    proto-radius: RADIUS
+    proto-tacacs: TACACS+
+
+    # Common ports
+    port-ssh: 22
+    port-telnet: 23
+    port-http: 80
+    port-https: 443
+    port-radius-auth: 1812
+    port-radius-acct: 1813
+    port-tacacs: 49

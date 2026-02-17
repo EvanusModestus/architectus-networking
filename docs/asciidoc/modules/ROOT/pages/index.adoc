@@ -1,0 +1,67 @@
+= Networking
+:description: Enterprise networking - routing, switching, NAC, firewalls
+:navtitle: Networking
+
+[.lead]
+Enterprise network architecture from access to core.
+
+== Core Competencies
+
+[cols="1,2"]
+|===
+|Domain |Coverage
+
+|**xref:fundamentals/index.adoc[Fundamentals]**
+|OSI model, TCP/IP, subnetting, VLANs
+
+|**xref:routing/index.adoc[Routing]**
+|OSPF, BGP, VRF, policy-based routing
+
+|**xref:switching/index.adoc[Switching]**
+|Spanning Tree, EtherChannel, port security
+
+|**xref:nac/index.adoc[Network Access Control]**
+|802.1X, Cisco ISE, RADIUS, profiling
+
+|**xref:firewalls/index.adoc[Firewalls]**
+|pfSense, Cisco ASA, Palo Alto
+
+|**xref:segmentation/index.adoc[Segmentation]**
+|Zero Trust, microsegmentation, SGT
+
+|**xref:wireless/index.adoc[Wireless]**
+|802.11 standards, WPA Enterprise, site surveys
+
+|**xref:troubleshooting/index.adoc[Troubleshooting]**
+|Packet capture, Wireshark analysis
+|===
+
+== Vendor Coverage
+
+This documentation covers multiple vendors:
+
+* **{vendor-cisco}** — IOS, IOS-XE, NX-OS
+* **{vendor-aruba}** — AOS-CX, wireless
+* **{vendor-pfsense}** — Open source firewall
+* **{vendor-paloalto}** — Next-gen firewall
+
+== 802.1X Deep Expertise
+
+Network access control is a specialty:
+
+[source]
+----
+┌──────────┐     EAP      ┌──────────┐    RADIUS    ┌──────────┐
+│ Endpoint │◄────────────►│ Switch/  │◄────────────►│   ISE    │
+│          │   802.1X     │   AP     │              │          │
+└──────────┘              └──────────┘              └──────────┘
+     │                                                    │
+     │         Certificate / Credential Validation        │
+     └────────────────────────────────────────────────────┘
+----
+
+== Related
+
+* xref:linux::eap-tls/index.adoc[Linux 802.1X] — Linux endpoint configuration
+* xref:windows::eap-tls/index.adoc[Windows 802.1X] — Windows endpoint configuration
+* xref:security::index.adoc[Security] — Identity and access management
