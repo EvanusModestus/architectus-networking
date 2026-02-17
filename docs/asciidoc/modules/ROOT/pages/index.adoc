@@ -11,28 +11,28 @@ Enterprise network architecture from access to core.
 |===
 |Domain |Coverage
 
-|**xref:fundamentals/index.adoc[Fundamentals]**
+|**Fundamentals**
 |OSI model, TCP/IP, subnetting, VLANs
 
-|**xref:routing/index.adoc[Routing]**
+|**Routing**
 |OSPF, BGP, VRF, policy-based routing
 
-|**xref:switching/index.adoc[Switching]**
+|**Switching**
 |Spanning Tree, EtherChannel, port security
 
-|**xref:nac/index.adoc[Network Access Control]**
+|**Network Access Control**
 |802.1X, Cisco ISE, RADIUS, profiling
 
-|**xref:firewalls/index.adoc[Firewalls]**
+|**Firewalls**
 |pfSense, Cisco ASA, Palo Alto
 
-|**xref:segmentation/index.adoc[Segmentation]**
+|**Segmentation**
 |Zero Trust, microsegmentation, SGT
 
-|**xref:wireless/index.adoc[Wireless]**
+|**Wireless**
 |802.11 standards, WPA Enterprise, site surveys
 
-|**xref:troubleshooting/index.adoc[Troubleshooting]**
+|**Troubleshooting**
 |Packet capture, Wireshark analysis
 |===
 
@@ -62,6 +62,6 @@ Network access control is a specialty:
 
 == Related
 
-* xref:linux::eap-tls/index.adoc[Linux 802.1X] — Linux endpoint configuration
-* xref:windows::eap-tls/index.adoc[Windows 802.1X] — Windows endpoint configuration
+* xref:linux::index.adoc[Linux] — Linux endpoint configuration
+* xref:windows::index.adoc[Windows] — Windows endpoint configuration
 * xref:security::index.adoc[Security] — Identity and access management
